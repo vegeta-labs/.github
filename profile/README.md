@@ -4,7 +4,9 @@
 
 Vegeta helps SPV and syndicate teams bring investors in, reconcile payments, calculate allocations and prepare investor replies. Open-source software.
 
-[Website](https://vegeta-ops.vercel.app/) · [Bulma — SPV Workspace](https://vegeta-ops.vercel.app/bulma/) · [Goten — Deal Calculations](https://vegeta-ops.vercel.app/goten/) · [Trunks — Operations Inbox](https://vegeta-ops.vercel.app/trunks/) · [Docs](https://vegeta-ops.vercel.app/docs/) · [Blog](https://vegeta-ops.vercel.app/blog/)
+<img src="https://raw.githubusercontent.com/vegeta-labs/.github/main/assets/vegeta-family-portrait.jpg" width="720" alt="Vegeta family portrait: the whole cast of Vegeta's illustrations lined up for a group photo by a lake" />
+
+[Website](https://vegeta-ops.vercel.app/) · [Bulma — SPV Workspace](https://vegeta-ops.vercel.app/bulma/) · [Goten — Deal Calculations](https://vegeta-ops.vercel.app/goten/) · [Trunks — Operations Inbox](https://vegeta-ops.vercel.app/trunks/) · [Demos](https://vegeta-ops.vercel.app/demos/) · [Explore](https://vegeta-ops.vercel.app/explore/) · [Docs](https://vegeta-ops.vercel.app/docs/) · [Blog](https://vegeta-ops.vercel.app/blog/)
 
 ## Products
 
